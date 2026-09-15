@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+/*
+ * Chick's Pops brand tokens (Tailwind v4 CSS-first theme).
+ * Any --color-* variable here is auto-generated into utilities,
+ * e.g. --color-brand-red -> bg-brand-red / text-brand-red / border-brand-red.
+ * Keep this file the single source of truth for brand color so the
+ * admin panel and customer site never drift apart.
+ */
+@theme {
+  --font-sans: "Poppins", ui-sans-serif, system-ui, -apple-system, sans-serif;
+
+  --color-brand-red: #c8202e;
+  --color-brand-red-dark: #a81726;
+  --color-brand-red-deep: #7e0f1c;
+  --color-brand-cream: #fbf1e1;
+  --color-brand-cream-dark: #f5e4c8;
+  --color-brand-yellow: #f4b93c;
+  --color-brand-yellow-dark: #dfa324;
+  --color-brand-ink: #2b2118;
+
+  --color-status-amber: #f0c24b;
+  --color-status-amber-bg: #fdf1d3;
+  --color-status-amber-text: #8a6412;
+
+  --color-status-blue: #6b8fe8;
+  --color-status-blue-bg: #e4ebfc;
+  --color-status-blue-text: #35519c;
+
+  --color-status-green: #5fae7e;
+  --color-status-green-bg: #e1f3e7;
+  --color-status-green-text: #2f7a4c;
+
+  --color-status-red: #e8748a;
+  --color-status-red-bg: #fce4e8;
+  --color-status-red-text: #b23350;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-brand-cream);
+  color: var(--color-brand-ink);
+}
+
+/* Thin, brand-colored scrollbar for the admin data tables */
+::-webkit-scrollbar {
+  height: 8px;
+  width: 8px;
+}
+::-webkit-scrollbar-thumb {
+  background-color: var(--color-brand-red);
+  border-radius: 9999px;
+}
